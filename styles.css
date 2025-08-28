@@ -1,0 +1,58 @@
+body {
+    font-family: Hedvig Letters Serif;
+    background-color: #2C2C2C;
+    align-items: center;
+    direction: ltr;
+    margin: 0;
+    height: 100vh;
+    justify-content: center;
+    display: flex;
+}
+
+.card {
+    background-color: #EEEEEE;
+    width: 450px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 9px 20px rgba(0, 0, 0, 0.8);
+    text-align: center;
+    border: 5px solid rgb(142, 22, 22);
+}
+
+.profile {
+    width: 100px;
+    border-radius: 50%;
+    border: 5px solid #d84040;
+}
+
+p {
+    color: #2C2C2C;
+    padding-bottom: 5px;
+}
+
+.socials {
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.socials a {
+    padding: 20px;
+    color: rgba(0, 0, 0, 0.7);
+    transition: color 0.3s;
+}
+
+.socials a:hover {
+    color: rgb(216, 64, 64)
+}
+
+
+.status {
+    display: flex;
+    text-align: center;
+}
+
+.each {
+    padding: 60px;
+    text-align: center;
+}
+
